@@ -27,6 +27,8 @@ In practice:
 
 <!-- IMAGE: example of a control that lands well (framing/DoF) vs one that varies -->
 
+<img width="1824" height="61" alt="Caution-GH" src="https://github.com/user-attachments/assets/da540456-8915-46a8-97e1-dbd80a16f932" />
+
 ---
 
 ## What's in the pipeline
