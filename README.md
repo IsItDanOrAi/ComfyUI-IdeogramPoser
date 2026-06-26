@@ -8,6 +8,9 @@ Pose a 3D figure, frame it with a real camera, drop in prop boxes, pick a palett
 
 ---
 
+<img width="1824" height="61" alt="Caution-GH" src="https://github.com/user-attachments/assets/e8be55c5-3cf8-4875-b4b1-2c9de2acb4a1" />
+
+
 ## ⚠️ Read this first — this is experimental
 
 This pack is **completely experimental**, and it's important to understand *why* before you judge the results.
