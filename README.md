@@ -1,3 +1,5 @@
+NOTE: This project isn't dead, but a MUCH bigger project that will help implement this became the natural path. Watch my other repos for news. 
+
 # ComfyUI-IdeogramPoser
 
 **A 3D pose + camera editor that turns a posed scene into structured, compositional prompts for Ideogram 4.**
